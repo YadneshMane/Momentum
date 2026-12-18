@@ -14,17 +14,19 @@ Stay consistent, cut mindless scrolling, and keep your data 100% on your device.
 
 ---
 
-## Download
+## Quick Links
 
-Grab the latest official signed APK from **[Releases → Latest](https://github.com/YadneshMane/Momentum/releases/latest)** and download **`Momentum-release.apk`**.
-
-> **Important:** Always download **`Momentum-release.apk`** from the official Releases page so you receive verified updates signed with the official Momentum key.
+- **Download Latest Release (`Momentum-release.apk`):** https://github.com/YadneshMane/Momentum/releases/latest
+- **All Releases (v1.0.1, v1.0.0 & future versions):** https://github.com/YadneshMane/Momentum/releases
+- **Developer GitHub Profile:** https://github.com/YadneshMane
 
 ---
 
 ## What Is Momentum?
 
 **Momentum** is a lightweight, offline-first Android focus app built for anyone who wants fewer distractions without clutter, accounts, or subscriptions. Pick the apps that pull you off track, start a focus timer, and let Momentum handle the rest.
+
+> **Important:** Always download **`Momentum-release.apk`** from the official Releases page so you receive verified updates signed with the official Momentum key.
 
 ---
 
@@ -44,7 +46,7 @@ Grab the latest official signed APK from **[Releases → Latest](https://github.
 
 ## Currently In Development
 
-These features are visible inside the app as **In Development / Coming Soon** while they are being finished and tested:
+These features appear inside the app as **In Development / Coming Soon** while they are being finished and tested:
 - **Strict Mode**
 - **YouTube Study Mode & Block Websites**
 
@@ -61,7 +63,7 @@ These features are visible inside the app as **In Development / Coming Soon** wh
 
 ## Privacy First
 
-Momentum is designed to run **100% locally and offline** on your phone:
+Momentum runs **100% locally and offline** on your phone:
 - No account or sign-in
 - No ads
 - No analytics or tracking
@@ -73,7 +75,7 @@ Momentum is designed to run **100% locally and offline** on your phone:
 <details>
 <summary><b>How to Install (First Time)</b></summary>
 
-1. Open the **[latest release](https://github.com/YadneshMane/Momentum/releases/latest)**.
+1. Open the **Download Latest Release** link: https://github.com/YadneshMane/Momentum/releases/latest
 2. Under **Assets**, download **`Momentum-release.apk`**.
 3. Open the downloaded file on your Android phone and allow **Install unknown apps** if prompted.
 4. Launch **Momentum** and complete the setup permissions in order:
@@ -87,7 +89,7 @@ Momentum is designed to run **100% locally and offline** on your phone:
 <details>
 <summary><b>How to Update to a Newer Version</b></summary>
 
-1. Download the new **`Momentum-release.apk`** from **[Releases → Latest](https://github.com/YadneshMane/Momentum/releases/latest)**.
+1. Download the new **`Momentum-release.apk`** from: https://github.com/YadneshMane/Momentum/releases/latest
 2. Install it **directly over your existing Momentum app** — do **not** uninstall first.
 3. Your sessions, daily goal, limits, and settings are preserved automatically.
 
@@ -136,6 +138,6 @@ Inside Momentum, go to **Settings → About → Check for Updates** to open the 
 
 <div align="center">
 
-Built with focus by **[Yadnesh Mane](https://github.com/YadneshMane)** · **[Download Latest Release](https://github.com/YadneshMane/Momentum/releases/latest)**
+Built with focus by **Yadnesh Mane**
 
 </div>
