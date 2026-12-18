@@ -2,12 +2,8 @@
 
 # Momentum
 
-**A clean, distraction-free Android focus timer and app blocker.**
+**A clean, distraction-free Android focus timer app.**
 
-Stay consistent, cut mindless scrolling, and keep your data 100% on your device.
-
-[[https://img.shields.io/badge/Android-8.0%2B%20(API%2026]-1F2937?style=for-the-badge)](#requirements)
-[[https://img.shields.io/badge/Privacy-100%25%20Offline-0F766E?style=for-the-badge]](#privacy-first)
 
 </div>
 
