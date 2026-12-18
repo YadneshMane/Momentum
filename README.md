@@ -6,7 +6,6 @@
 
 Stay consistent, cut mindless scrolling, and keep your data 100% on your device.
 
-[[https://img.shields.io/badge/Download-Latest%20APK-6C63FF?style=for-the-badge&logo=android&logoColor=white]](https://github.com/YadneshMane/Momentum/releases/latest)
 [[https://img.shields.io/badge/Android-8.0%2B%20(API%2026]-1F2937?style=for-the-badge)](#requirements)
 [[https://img.shields.io/badge/Privacy-100%25%20Offline-0F766E?style=for-the-badge]](#privacy-first)
 
