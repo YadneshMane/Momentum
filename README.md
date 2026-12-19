@@ -12,7 +12,7 @@
 ## Quick Links
 
 - **Download Latest Release (`Momentum-release.apk`):** https://github.com/YadneshMane/Momentum/releases/latest
-- **All Releases (v1.0.1, v1.0.0 & future versions):** https://github.com/YadneshMane/Momentum/releases
+- **All Releases (v1.0.0 & future versions):** https://github.com/YadneshMane/Momentum/releases
 - **Developer GitHub Profile:** https://github.com/YadneshMane
 
 ---
