@@ -2,137 +2,113 @@
 
 # Momentum
 
-**A clean, distraction-free Android focus timer app.**
+**A 100% offline Android focus timer, app blocker, and distraction shield.**
 
+Zero `INTERNET` permission. Zero ads. Zero accounts. Zero tracking. Everything stays strictly on your device.
+
+[**⬇️ Download v1.0.2**](https://github.com/YadneshMane/Momentum/releases/latest) · [**🛡️ VirusTotal Report**](https://www.virustotal.com/gui/file/fbed16af39354625094a8a9a51f59c2d0f6ffe072635382361d636261f0c3092) · [**📋 All Releases**](https://github.com/YadneshMane/Momentum/releases)
 
 </div>
 
 ---
 
-## Quick Links
-
-- **Download Latest Release (`Momentum-release.apk`):** https://github.com/YadneshMane/Momentum/releases/latest
-- **All Releases (v1.0.0 & future versions):** https://github.com/YadneshMane/Momentum/releases
-- **Developer GitHub Profile:** https://github.com/YadneshMane
-
----
-
-## What Is Momentum?
-
-**Momentum** is a lightweight, offline-first Android focus app built for anyone who wants fewer distractions without clutter, accounts, or subscriptions. Pick the apps that pull you off track, start a focus timer, and let Momentum handle the rest.
-
-> **Important:** Always download **`Momentum-release.apk`** from the official Releases page so you receive verified updates signed with the official Momentum key.
-
----
-
-## Key Features
+## ✨ Features
 
 | Feature | What It Does |
-|---|---|
-| **Focus & Break Timer** | Customize session lengths, switch smoothly between Focus and Break modes, track your daily goal with a live progress bar, and complete sessions cleanly at `0:00`. |
-| **App Blocking** | Choose distracting apps to pause automatically during active focus sessions. |
-| **Daily App Limits** | Set daily usage caps on apps you want to spend less time on. |
-| **Shorts & Reels Blockers** | Toggle blocking for **YouTube Shorts**, **Instagram Reels**, and **Snapchat Spotlight**. |
-| **Screen Time & Top Apps** | View your daily device screen time and **Top Apps Today** with real app icons (local on-device only). |
-| **Insights & Streaks** | Track focus minutes, completed sessions, break sessions, early exits, your **7-Day Rhythm**, and your **Focus Streak**. |
-| **Liquid Glass Dark UI** | Clean, calm dark interface designed to stay out of your way. |
+| :--- | :--- |
+| ⏱️ **Focus Timer** | Clean, customizable focus & break sessions with a live ring, daily goal tracking, and optional **Keep screen on** |
+| 🔔 **Live Notification Card** | Always-on control card synced to your theme — shows daily progress, streak, live countdown, rotating micro-quotes, quick buttons (**Start Focus**, **Study ON/OFF**, **Pause/Resume**, **End**), swipe-to-restore, and an **Accessibility watchdog** |
+| 🛡️ **App Blocking** | Blocks distracting apps you pick while Blocking is active, plus daily app limits |
+| ⚡ **Shorts & Feeds Blocker** | Stops endless scrolling in **YouTube Shorts**, **Instagram Reels**, and **Snapchat Spotlight** |
+| 📺 **YouTube Study Mode** | Keep YouTube focused on your chosen study channels inside the real YouTube app — keeps Home, Search, speed, captions & fullscreen while blocking Shorts and non-allowed videos (zero PiP kick-out!) |
+| 🌐 **Block Websites** | Offline protection against **211+ adult domains**, harmful/phishing patterns, and your custom blocklist across major Android browsers |
+| 📊 **Insights & History** | 7-day focus rhythm, daily goal progress, and local session history |
+| 🧭 **3D Stacked Menu** | Tap the Momentum logo on **Home** for a smooth 3D side menu with focused pages for **Permissions**, **Advanced protection**, **Appearance**, **Data & privacy**, and **About** |
+| 🎨 **7 Live Themes** | **Dark / Light / System** modes with 7 gradient palettes + **Lite, Standard, and Ultra** visual effects (auto-recommends the best tier for your phone) |
 
 ---
 
-## Currently In Development
+## 📥 Download & Install
 
-These features appear inside the app as **In Development / Coming Soon** while they are being finished and tested:
-- **Strict Mode**
-- **YouTube Study Mode & Block Websites**
+1. Go to [**Releases**](https://github.com/YadneshMane/Momentum/releases/latest).
+2. Download **`Momentum-release.apk`** (~2.5 MB).
+3. Install it on your Android device (**Android 8.0+ / API 26+**).
 
----
-
-## Requirements
-
-- **OS:** Android 8.0 (Oreo / API 26) or newer
-- **Package ID:** `com.momentum.app`
-- **Account:** None required
-- **Internet:** Not required for daily use
-
----
-
-## Privacy First
-
-Momentum runs **100% locally and offline** on your phone:
-- No account or sign-in
-- No ads
-- No analytics or tracking
-- No cloud sync — your sessions, goals, and limits never leave your device
-- Clear your session history anytime from **Settings → Data & privacy**
-
----
+- **Updating from `v1.0.0` or `v1.0.1`?** Install **`Momentum-release.apk`** straight over your existing app — same `CN=Momentum` signing key, **zero data loss**.
 
 <details>
-<summary><b>How to Install (First Time)</b></summary>
+<summary><b>⚠️ Seeing a Google Play Protect warning in India? (Read this)</b></summary>
 
-1. Open the **Download Latest Release** link: https://github.com/YadneshMane/Momentum/releases/latest
-2. Under **Assets**, download **`Momentum-release.apk`**.
-3. Open the downloaded file on your Android phone and allow **Install unknown apps** if prompted.
-4. Launch **Momentum** and complete the setup permissions in order:
-   - **Background Usage** → set to **Unrestricted**
-   - **Device Accessibility** → turn **On**
-   - **Notifications** → allow live timer updates
-5. Open **Settings → Permissions & system** and turn on **Usage Access** to unlock **Device screen time** and **Top Apps Today**.
+Because Momentum uses Android's **Accessibility API** to block apps, Shorts, YouTube distractions, and websites (**with zero `INTERNET` permission**), APKs downloaded through Chrome in India trigger Google Play Protect's **Enhanced Fraud Protection** — even for 100% legitimate offline apps.
+
+**Safe ways to install:**
+- Use **[Obtainium](https://obtainium.imranr.dev/)**, **Shizuku**, or **`adb install -r Momentum-release.apk`** (skips the browser download flag), **or**
+- Open **Play Store → Profile → Play Protect → ⚙️ →** temporarily turn **OFF** *Scan apps with Play Protect* → install **`Momentum-release.apk`** → **immediately turn it back ON**.
+
+You can verify the exact APK independently via the [**VirusTotal Scan Report**](https://www.virustotal.com/gui/file/fbed16af39354625094a8a9a51f59c2d0f6ffe072635382361d636261f0c3092) and checksums below.
 
 </details>
 
 <details>
-<summary><b>How to Update to a Newer Version</b></summary>
+<summary><b>🔔 Get notified when new updates drop</b></summary>
 
-1. Download the new **`Momentum-release.apk`** from: https://github.com/YadneshMane/Momentum/releases/latest
-2. Install it **directly over your existing Momentum app** — do **not** uninstall first.
-3. Your sessions, daily goal, limits, and settings are preserved automatically.
-
-</details>
-
-<details>
-<summary><b>Permissions Explained</b></summary>
-
-Momentum only asks for permissions needed for its core features:
-- **Accessibility Service:** Detects foreground apps and short-form video feeds that you choose to block.
-- **Usage Access:** Reads daily app usage locally on your phone to display screen time and **Top Apps Today**.
-- **Notifications:** Shows remaining time during active Focus and Break sessions.
-- **Battery / Background Usage (Unrestricted):** Keeps timers and app blocking reliable in the background and after restarts.
-
-**Not requested:** SMS, Call Logs, Contacts, Location, Camera, Microphone, or Notification Reader access.
-
-</details>
-
-<details>
-<summary><b>Keep Blocking Reliable on Your Phone Brand</b></summary>
-
-Some Android manufacturers aggressively close background apps. For best results:
-
-- **Xiaomi / Redmi / POCO (MIUI / HyperOS):** Enable **Autostart**, set **Battery saver → No restrictions**, and **Lock** Momentum in Recent Apps.
-- **OnePlus / Realme (OxygenOS / Realme UI):** Turn on **Allow background activity** and **Allow auto launch**, disable **Pause app activity if unused**, and **Lock** in Recent Apps.
-- **Samsung (One UI):** Set **Battery → Unrestricted**, add Momentum to **Never auto sleeping apps**, and disable **Remove permissions if unused**.
-- **Vivo / iQOO (Funtouch OS / OriginOS):** Set **Background power consumption → Don't restrict**, enable **Autostart**, and **Lock** Momentum in Recent Apps.
-
-</details>
-
-<details>
-<summary><b>Quick FAQ</b></summary>
-
-**Does Momentum collect or upload my screen time?**  
-No. All calculations stay strictly on your device.
-
-**Why does granting Usage Access sometimes turn Accessibility off briefly?**  
-Android restarts an app's process when Usage Access is toggled. Enable **Usage Access** first and **Accessibility** second, and both will stay active — including across phone restarts.
-
-**Where can I check for updates?**  
-Inside Momentum, go to **Settings → About → Check for Updates** to open the latest release page directly.
+Since Momentum is **100% offline**, it never checks the internet for updates in the background. To get notified automatically:
+- **On GitHub:** Tap **Watch → Custom → Releases** at the top of this repo.
+- **On Android:** Add `https://github.com/YadneshMane/Momentum` to **[Obtainium](https://obtainium.imranr.dev/)** for one-tap update alerts and installs.
 
 </details>
 
 ---
 
-<div align="center">
+## 🛡️ Privacy & Security
 
-Built with focus by **Yadnesh Mane**
+Momentum is built to be **100% offline by design**:
+- **No `INTERNET` permission** — the app cannot send any data off your phone.
+- **No ads, trackers, analytics, or accounts.**
+- **No SMS, call, contact, location, camera, or microphone permissions.**
+- All sessions, blocked lists, themes, and preferences stay strictly in local device storage — and you can wipe everything anytime via **Settings → Data & privacy → Delete All Local Data**.
 
-</div>
+### Verification (`v1.0.2`)
+
+| Check | Value |
+| :--- | :--- |
+| **Package Name** | `com.momentum.app` |
+| **VirusTotal Report** | [View Scan Report](https://www.virustotal.com/gui/file/fbed16af39354625094a8a9a51f59c2d0f6ffe072635382361d636261f0c3092) |
+| **APK SHA-256 (`v1.0.2`)** | `fbed16af39354625094a8a9a51f59c2d0f6ffe072635382361d636261f0c3092` |
+| **Signing Certificate** | `CN=Momentum` |
+| **Cert SHA-256** | `5b4edd8412ff3bf2be9c5c168fad3488eafdf8db737171f08b663eceebf604b0` |
+
+---
+
+## Permissions
+
+<details>
+<summary><b>Click to view every permission Momentum uses</b></summary>
+
+| Permission | Purpose |
+| :--- | :--- |
+| `Accessibility Service` *(user opt-in)* | Detects selected blocked apps, Shorts/Reels/Spotlight, non-allowed YouTube videos in Study Mode, and blocked websites — strictly on-device |
+| `Usage Access` *(user opt-in)* | Shows daily screen-time stats & app limits |
+| `POST_NOTIFICATIONS` | Live focus countdown & interactive Momentum notification card |
+| `FOREGROUND_SERVICE` / `DATA_SYNC` | Keeps active focus sessions running reliably |
+| `RECEIVE_BOOT_COMPLETED` | Restores active timer alarms after a device reboot |
+| `WAKE_LOCK` | Ensures focus timer completion fires accurately |
+
+**Not requested:** `INTERNET`, `ACCESS_NETWORK_STATE`, `SYSTEM_ALERT_WINDOW`, `READ_SMS`, `READ_CALL_LOG`, `READ_CONTACTS`, `CAMERA`, `RECORD_AUDIO`, or `LOCATION`.
+
+</details>
+
+---
+
+## 💡 Tips for Best Reliability
+
+- Set **Battery optimization → Unrestricted** for Momentum in App info.
+- Turn **Pause app activity if unused → OFF**.
+- Lock Momentum in your **Recents** screen (prevents aggressive OEM battery killers from turning Accessibility off).
+- On **Android 13+**, enable **Allow restricted settings** once in `App info → ⋮` before turning on Accessibility.
+
+---
+
+## 🔮 Roadmap
+
+- **v1.0.3:** **Strict Mode** *(currently locked on the Blocking tab)* — lock active focus sessions so you can't exit early.
